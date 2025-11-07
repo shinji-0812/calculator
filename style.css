@@ -1,0 +1,81 @@
+body{
+    background-color: aqua;
+}
+
+.box{
+    background-color: orange;
+    justify-self: center;
+    margin-top: 150px;
+    padding: 20px;
+    border-radius: 40px;
+    animation: fall 3s forwards;
+}
+@keyframes fall{
+    0%{
+        box-shadow: 1000px 1000px 1000px black;
+    }
+    100%{
+        box-shadow: 10px 10px 10px black;
+    }
+}
+
+.keys button{
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+.bar{
+    background-color: white;
+    height: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    border-radius: 10px;
+}
+#numerical{
+    display: flex;
+    justify-content: right;
+    font-size: 30px;
+
+}
+
+.mgabuang div{
+    position: absolute;
+    top: -30%;
+    
+    
+}
+.sam{
+    display: none;
+    left: 35%;
+}
+.uchifuck{
+    display: none;
+    left: 30%;
+}
+
+@keyframes fade_in{
+    0%{
+        filter: brightness(100%);
+    }
+    10%{
+        filter: brightness(10%);
+    }
+    20%{
+        filter: brightness(100%);
+    }
+    30%{
+        filter: brightness(10%);
+    }
+    80%{
+        filter: brightness(0%);
+        background-color: black;
+    }
+    100%{
+        filter: brightness(100%);
+        background-color: black;
+    }
+}
